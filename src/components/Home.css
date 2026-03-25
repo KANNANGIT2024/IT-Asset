@@ -1,0 +1,15 @@
+.Home-grid{
+    display: flex;
+    width: 100%;
+}
+
+.nav-home {
+    width: 20%;
+}
+
+.head-home{
+    width: 100%;
+}
+/* .home-list{
+    width: 80;
+} */

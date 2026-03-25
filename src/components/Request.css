@@ -1,0 +1,133 @@
+.table-container {
+  padding: 20px;
+  background-color: #f6f8fb;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.request-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.request-table thead {
+  background: #f1f3f7;
+}
+
+.request-table th {
+  padding: 12px;
+  text-align: left;
+  font-size: 14px;
+  color: #555;
+}
+
+.request-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.request-table tr:hover {
+  background: #f9fbff;
+}
+
+/* Inputs */
+input,
+select {
+  padding: 6px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+}
+
+/* Badge */
+.badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.badge select {
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+/* Colors */
+.blue {
+  background: #e7edff;
+  color: #3b5bdb;
+}
+.pink {
+  background: #ffe7f1;
+  color: #d63384;
+}
+.gray {
+  background: #eef1f4;
+  color: #495057;
+}
+.red {
+  background: #ffe3e3;
+  color: #c92a2a;
+}
+
+/* Dot */
+.badge-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.blue-dot {
+  background: #3b5bdb;
+}
+.pink-dot {
+  background: #d63384;
+}
+.gray-dot {
+  background: #868e96;
+}
+.red-dot {
+  background: #c92a2a;
+}
+
+/* Approval */
+.approval {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #eee9ff;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+.approval select {
+  border: none;
+  background: transparent;
+  outline: none;
+}
+
+.approval-dot {
+  width: 8px;
+  height: 8px;
+  background: #5f3dc4;
+  border-radius: 50%;
+}
+
+/* Button */
+.add-btn {
+  margin-bottom: 15px;
+  padding: 8px 14px;
+  border: none;
+  background: #4c8bf5;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #3a6fd8;
+}
